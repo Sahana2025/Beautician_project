@@ -1,0 +1,153 @@
+
+.about-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.about-hero {
+    text-align: center;
+    background: linear-gradient(135deg, #f7ede8, #fff3ed);
+    padding: 50px 20px;
+    border-radius: 30px;
+    margin-bottom: 40px;
+}
+
+
+
+/*.about-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}*/
+
+
+
+
+
+.about-hero h1 {
+    font-size: 2.5rem;
+    color: #b45f2b;
+    margin-bottom: 10px;
+}
+
+.about-hero p {
+    font-size: 1.2rem;
+    color: #7a5348;
+}
+
+.about-section h2 {
+    color: #b45f2b;
+    margin: 30px 0 15px 0;
+    border-left: 5px solid #e8b4b8;
+    padding-left: 15px;
+}
+
+.about-story, .about-mission, .about-values, .about-team {
+    margin-bottom: 40px;
+}
+
+.about-values ul {
+    list-style: none;
+    padding: 0;
+}
+
+.about-values li {
+    margin: 12px 0;
+    font-size: 1.1rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.about-values li i {
+    color: #e8b4b8;
+    width: 30px;
+}
+
+.team-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.team-member {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    width: 220px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: 0.2s;
+}
+
+.team-member:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.team-member i {
+    color: #b45f2b;
+    margin-bottom: 10px;
+}
+
+.team-member h3 {
+    margin: 10px 0 5px;
+    font-size: 1.2rem;
+}
+
+.team-member p {
+    color: #7a5348;
+    font-size: 0.9rem;
+}
+
+.team-member small {
+    color: #aaa;
+    font-size: 0.8rem;
+}
+
+.about-cta {
+    text-align: center;
+    background: #fff5f0;
+    padding: 40px;
+    border-radius: 30px;
+    margin-top: 40px;
+}
+
+.about-cta .btn-primary, .about-cta .btn-outline {
+    margin: 10px;
+    display: inline-block;
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid #b45f2b;
+    color: #b45f2b;
+    padding: 10px 20px;
+    border-radius: 40px;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+.btn-outline:hover {
+    background: #b45f2b;
+    color: white;
+}
+
+
+@media (max-width: 768px) {
+    .team-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+    .about-hero h1 {
+        font-size: 1.8rem;
+    }
+    .about-cta .btn-primary, .about-cta .btn-outline {
+        display: block;
+        width: 80%;
+        margin: 10px auto;
+    }
+}

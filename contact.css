@@ -1,0 +1,164 @@
+/* Contact page specific styles */
+.contact-page {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.contact-hero {
+    text-align: center;
+    background: linear-gradient(135deg, #f7ede8, #fff3ed);
+    padding: 40px 20px;
+    border-radius: 30px;
+    margin-bottom: 40px;
+}
+
+.contact-hero h1 {
+    font-size: 2.5rem;
+    color: #b45f2b;
+    margin-bottom: 10px;
+}
+
+.contact-hero p {
+    font-size: 1.1rem;
+    color: #7a5348;
+}
+
+.contact-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 50px;
+}
+
+.contact-info {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.contact-info h2 {
+    color: #b45f2b;
+    margin-bottom: 25px;
+    border-left: 5px solid #e8b4b8;
+    padding-left: 15px;
+}
+
+.info-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    align-items: flex-start;
+}
+
+.info-item i {
+    font-size: 1.5rem;
+    color: #e8b4b8;
+    width: 40px;
+    margin-top: 5px;
+}
+
+.info-item h3 {
+    font-size: 1.1rem;
+    margin-bottom: 5px;
+    color: #2d2a24;
+}
+
+.info-item p {
+    color: #6c6c6c;
+    line-height: 1.5;
+}
+
+.contact-form {
+    flex: 1;
+    background: white;
+    padding: 25px;
+    border-radius: 24px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.contact-form h2 {
+    color: #b45f2b;
+    margin-bottom: 20px;
+    border-left: 5px solid #e8b4b8;
+    padding-left: 15px;
+}
+
+.contact-form .form-group {
+    margin-bottom: 18px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 500;
+    color: #2d2a24;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.95rem;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #e67e22;
+}
+
+.btn-submit {
+    background: #b45f2b;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: 0.2s;
+    width: 100%;
+}
+
+.btn-submit:hover {
+    background: #e67e22;
+}
+
+.form-note {
+    font-size: 0.8rem;
+    color: #aaa;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.map-container {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.map-container h2 {
+    color: #b45f2b;
+    margin-bottom: 20px;
+}
+
+.map-container iframe {
+    border-radius: 24px;
+    width: 100%;
+    max-width: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-container {
+        flex-direction: column;
+    }
+    .contact-hero h1 {
+        font-size: 1.8rem;
+    }
+}

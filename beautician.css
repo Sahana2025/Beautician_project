@@ -1,0 +1,424 @@
+/* General Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #faf7f2;
+    color: #2d2a24;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 20px 0;
+}
+
+/* Navigation */
+.navbar {
+    background: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 15px 0;
+}
+.navbar a {
+    color: #8b4513;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+.navbar a:hover {
+    color: #5d2e0d;
+}
+
+/* Section Titles */
+.section-title {
+    text-align: center;
+    font-size: 2.2rem;
+    margin: 40px 0 30px;
+    color: #b45f2b;
+    position: relative;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 3px;
+    background: #e67e22;
+    margin: 10px auto 0;
+}
+
+/* Services Grid – Fix CLS */
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+    margin: 40px 0;
+}
+.service-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+    display: flex;
+    flex-direction: column;
+    min-height: 440px; /* Adjust based on actual content – prevents CLS */
+}
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+.service-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 300 / 200;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+.service-info {
+    padding: 20px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+.service-info h3 {
+    font-size: 1.4rem;
+    margin-bottom: 10px;
+    color: #2d2a24;
+}
+.service-desc {
+    color: #4a4a4a;
+    font-size: 0.9rem;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+.service-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 20px;
+}
+.price {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #c45a1a;
+}
+.duration {
+    color: #6c6c6c;
+    font-size: 0.85rem;
+}
+.btn-book {
+    display: inline-block;
+    background: #b45f2b;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 25px;
+    transition: background 0.3s;
+    font-weight: 500;
+    text-align: center;
+    margin-top: auto;
+    align-self: flex-start;
+}
+.btn-book:hover {
+    background: #e67e22;
+}
+
+/* Booking Form */
+.booking-container {
+    max-width: 600px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+}
+.booking-container h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #b45f2b;
+}
+.form-group {
+    margin-bottom: 20px;
+}
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 500;
+    color: #2d2a24;
+}
+input, select, textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+input:focus, select:focus, textarea:focus {
+    outline: none;
+    border-color: #e67e22;
+}
+.btn-submit {
+    background: #b45f2b;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.3s;
+    width: 100%;
+}
+.btn-submit:hover {
+    background: #e67e22;
+}
+
+/* Login & Register Forms */
+.login-wrapper, .register-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 80vh;
+}
+.login-container, .register-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+    width: 100%;
+    max-width: 400px;
+}
+.login-box h2, .register-box h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #b45f2b;
+}
+.error-message {
+    background: #ffebee;
+    color: #c62828;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+    font-size: 0.9rem;
+}
+.success-message {
+    background: #e8f5e9;
+    color: #2e7d32;
+    padding: 10px;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+.btn-login, .btn-register {
+    background: #b45f2b;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 25px;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+}
+.register-link, .login-link {
+    text-align: center;
+    margin-top: 20px;
+}
+.register-link a, .login-link a {
+    color: #e67e22;
+    text-decoration: none;
+}
+
+/* Appointments Table */
+.appointments-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+.appointments-table th,
+.appointments-table td {
+    border: 1px solid #ddd;
+    padding: 8px;
+    text-align: left;
+}
+.appointments-table th {
+    background: #b45f2b;
+    color: white;
+}
+.status-pending {
+    color: #856404;
+    background-color: #fff3cd;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+.status-confirmed {
+    color: #155724;
+    background-color: #d4edda;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+.status-completed {
+    color: #004085;
+    background-color: #cce5ff;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+.status-cancelled {
+    color: #721c24;
+    background-color: #f8d7da;
+    display: inline-block;
+    padding: 2px 8px;
+    border-radius: 12px;
+}
+.btn-cancel {
+    background: #dc3545;
+    color: white;
+    text-decoration: none;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    transition: background 0.2s;
+}
+.btn-cancel:hover {
+    background: #c82333;
+}
+
+/* Dashboard */
+.dashboard-stats {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 30px 0;
+}
+.stat-card {
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    text-align: center;
+    flex: 1;
+}
+.quick-actions {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    margin: 20px 0;
+}
+.quick-actions .btn {
+    background: #b45f2b;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 25px;
+    transition: background 0.2s;
+}
+.quick-actions .btn:hover {
+    background: #e67e22;
+}
+
+/* Admin Actions */
+.admin-actions {
+    text-align: center;
+    margin: 20px 0;
+}
+.btn-add {
+    background: #28a745;
+    color: white;
+    text-decoration: none;
+    padding: 8px 20px;
+    border-radius: 25px;
+    display: inline-block;
+}
+.btn-add:hover {
+    background: #218838;
+}
+.btn-primary, .btn-secondary {
+    display: inline-block;
+    padding: 8px 16px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: 500;
+}
+.btn-primary {
+    background: #b45f2b;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+.btn-primary:hover {
+    background: #e67e22;
+}
+.btn-secondary {
+    background: #6c757d;
+    color: white;
+}
+.btn-secondary:hover {
+    background: #5a6268;
+}
+
+/* Skip Link (Accessibility) */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #b45f2b;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    text-decoration: none;
+}
+.skip-link:focus {
+    top: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+    .navbar ul {
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 10px 0;
+    }
+    .services-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+    .service-card {
+        min-height: auto; /* on mobile, let it be dynamic */
+    }
+    .form-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+    .dashboard-stats {
+        flex-direction: column;
+        gap: 10px;
+    }
+    .appointments-table {
+        display: block;
+        overflow-x: auto;
+    }
+}
